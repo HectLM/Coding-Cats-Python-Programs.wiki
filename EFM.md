@@ -1,0 +1,3 @@
+# The Process Behind The EFM Series
+It was originally going to be one part, for a school project, but my friends who had tested it said they wanted more parts, as the first ended in a cliff-hanger. I based it off of the RPG Raspberry-Pi lesson (https://projects.raspberrypi.org/en/projects/rpg/0?classId=229d68be-9d27-4e32-9e60-ac7c062fab09&assignmentId=5e7af7ac-96c7-4a84-99b1-430b2a709ae2&submissionId=f77cf79f-4194-e1f4-1c32-a636b3d344e2) and am really happy with the way it developed :)
+## -Hector
