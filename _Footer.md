@@ -1,0 +1,1 @@
+Please note that Coding Cats is only a small organisation, with 6 people working in it. It may take a while to produce pieces of code.
